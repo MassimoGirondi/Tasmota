@@ -22,6 +22,7 @@
 
 #define TASMOTA_SHA_SHORT                      // Filled by Github sed
 
-const uint32_t TASMOTA_VERSION = 0x10010000;   // 16.1.0
+const uint32_t TASMOTA_VERSION = 0x7F0C141A;   // 127.12.20.26 - date-stamped fork version, kept above
+                                               // any official release so we never get auto-upgrade prompts
 
 #endif  // _TASMOTA_VERSION_H_
